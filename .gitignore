@@ -1,0 +1,26 @@
+# Running the pipeline writes patient-level tables, fitted models and simulations into
+# work/ folders. They must never be committed (PhysioNet data use agreement).
+**/work/
+**/outputs/
+*.pkl
+*.npz
+*.pt
+*.csv
+*.csv.gz
+*.parquet
+*.npy
+*.log
+data_paths.local.cfg
+# Paper 5: folders the scripts write locally (patient-level or derived from credentialed data)
+**/extract*/
+**/audit/
+**/prelock/
+**/rebuild/
+**/results/
+**/review/
+**/review_returned/
+**/frozen_*/
+**/work_*/
+*.docx
+# Hospital identifiers used by the Part 3 sensitivity analyses (kept local, see README)
+withheld_hospitals.json
